@@ -41,7 +41,7 @@ AI_NETWORK_ERRORS = (
 
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 VERSION_PATH = os.path.join(_SCRIPT_DIR, "version.json")
-UPDATE_REPO = os.environ.get("LIFELINE_UPDATE_REPO", "jackberrycarter/lifeline").strip()
+UPDATE_REPO = os.environ.get("LIFELINE_UPDATE_REPO", "ownlinelabs/lifeline").strip()
 UPDATE_BRANCH = os.environ.get("LIFELINE_UPDATE_BRANCH", "main").strip()
 UPDATE_BASE_URL = os.environ.get("LIFELINE_UPDATE_BASE_URL", "").strip().rstrip("/")
 _UPDATE_LOCK = threading.Lock()

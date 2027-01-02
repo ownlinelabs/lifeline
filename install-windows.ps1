@@ -1,14 +1,14 @@
 # Lifeline - Windows 11 Easy Installer & Updater
 # Run directly in PowerShell:
-#   irm https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install-windows.ps1 | iex
+#   irm https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install-windows.ps1 | iex
 # Or double-click Install-Lifeline.bat from the downloaded ZIP.
 # Re-running on an existing install automatically updates Lifeline hands-free
 # without touching your health database, photos, or settings.
 
 $ErrorActionPreference = "Stop"
 
-$RepoZip     = "https://github.com/jackberrycarter/lifeline/archive/refs/heads/main.zip"
-$RepoRaw     = "https://raw.githubusercontent.com/jackberrycarter/lifeline/main"
+$RepoZip     = "https://github.com/ownlinelabs/lifeline/archive/refs/heads/main.zip"
+$RepoRaw     = "https://raw.githubusercontent.com/ownlinelabs/lifeline/main"
 $InstallRoot = Join-Path $env:LOCALAPPDATA "Lifeline"
 $AppDir      = Join-Path $InstallRoot "app"
 $StaticDir   = Join-Path $AppDir "static"
@@ -204,7 +204,7 @@ try {
     try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
     $tmpInstaller = Join-Path $env:TEMP ("lifeline-install-" + [guid]::NewGuid().ToString("N") + ".ps1")
     $cb = Get-Date -Format "yyyyMMddHHmmss"
-    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install-windows.ps1?t=$cb" -OutFile $tmpInstaller -UseBasicParsing
+    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install-windows.ps1?t=$cb" -OutFile $tmpInstaller -UseBasicParsing
     & $tmpInstaller
 } catch {
     Write-Host ""

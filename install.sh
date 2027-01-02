@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Lifeline — Easy Linux & macOS Installer & Updater
 # One-liner (install or update):
-#   curl -fsSL https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install.sh | bash
 # Or from a downloaded copy:
 #   ./install.sh
 # Re-running on an existing install automatically updates hands-free without
@@ -9,7 +9,7 @@
 
 set -euo pipefail
 
-REPO_ZIP="${LIFELINE_ARCHIVE_URL:-https://github.com/jackberrycarter/lifeline/archive/refs/heads/main.zip}"
+REPO_ZIP="${LIFELINE_ARCHIVE_URL:-https://github.com/ownlinelabs/lifeline/archive/refs/heads/main.zip}"
 PORT="${LIFELINE_PORT:-8420}"
 INSTALL_ROOT="${LIFELINE_DIR:-$HOME/.local/share/lifeline}"
 APP_DIR="$INSTALL_ROOT/app"
@@ -173,9 +173,9 @@ cat > "$INSTALL_ROOT/update.sh" <<EOF
 set -euo pipefail
 echo "Updating Lifeline from GitHub (your health data is never touched)..."
 if command -v curl >/dev/null 2>&1; then
-  curl -fsSL https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install.sh | bash -s -- --update
+  curl -fsSL https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install.sh | bash -s -- --update
 elif command -v wget >/dev/null 2>&1; then
-  wget -qO- https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install.sh | bash -s -- --update
+  wget -qO- https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install.sh | bash -s -- --update
 else
   echo "Need curl or wget to update Lifeline." >&2
   exit 1

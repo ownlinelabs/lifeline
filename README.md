@@ -28,7 +28,7 @@ or Home Assistant) right in your browser without editing config files.
 paste this, and hit Enter:
 
 ```powershell
-irm https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install-windows.ps1 | iex
+irm https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install-windows.ps1 | iex
 ```
 
 **Option B — Download & double-click:** Click **Code → Download ZIP** above,
@@ -44,7 +44,7 @@ want phones on your home Wi-Fi to connect.
 ### Linux / macOS
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jackberrycarter/lifeline/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ownlinelabs/lifeline/main/install.sh | bash
 ```
 
 Sets up a background service (`systemd --user`, no `sudo` needed), leaves any
